@@ -1,6 +1,11 @@
 {
     "changelogs": [{
-        "name": "[WIP] OMG ITS THE PROJECTS UPDATE I CAN RETIRE OMGOMGOMGGGGGGGGGG",
+        "name": "PART 2: i have indeed been expanded",
+        "date": "15 December 2026",
+        "realHTML": "<p>Part 2 of the Projects update!</p><ul><li>Expanded About Me has been added! <a href='./about-me.html'>Click here to go to it</a>!</li><li>Images in the main project navigation!</li><li>Reordered/Updated the CSS for better consistency all around.</li><li>Added a placeholder to the Image Viewer!</li></ul>",
+        "notes": "Sorry for the long wait, I was delibrately taking a break for the month. Still on break, but admittedly this update has been shelved long enough. On an unrelated note, this projects update is looking to be the biggest update to the site... Watch out for Part 3 when I redo the entire website lmao"
+    }, {
+        "name": "PART 1: OMG ITS THE PROJECTS UPDATE I CAN RETIRE OMGOMGOMGGGGGGGGGG",
         "date": "25 November 2026",
         "realHTML": "<ul><li>Code Cleanup</li><li>Image Viewer Preview's position has been tweaked up! :3</li><li><a href='./projects.html'>New Projects Page!</a> Check out my projects blehhhhhh<ul><li>Expect the projects page to have more polish soon... this update took long enough already.</li></ul></li><li>Minor CSS changes because they're just needed and they're nice</li></ul>",
         "notes": "One update left... maybe two."
