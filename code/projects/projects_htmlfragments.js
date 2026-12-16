@@ -24,6 +24,6 @@ fetch(fragmentURL).then((response) => response.text())
     })
     .then(() => {
         updateImageEmbeds();
-        updateScratchEmbeds();
+        // updateScratchEmbeds();
     })
 

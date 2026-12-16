@@ -24,12 +24,11 @@ function createTaskbarButton(name, link) {
 
 const aboutme = createTaskbarButton("About Me", "./about-me.html");
 const changelog = createTaskbarButton("Changelog", "./changelog.html");
-// const accounts = createTaskbarButton("Accounts", "./accounts.html");
 const projects = createTaskbarButton("Projects", "./projects.html");
 
 taskbar.appendChild(scattyingMarketing);
 
 taskbar.appendChild(aboutme);
-taskbar.appendChild(changelog);
 // taskbar.appendChild(accounts);
 taskbar.appendChild(projects);
+taskbar.appendChild(changelog);

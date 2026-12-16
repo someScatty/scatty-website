@@ -6,6 +6,7 @@
     <link href="css/extra.css" rel="stylesheet" type="text/css">
 
     <script src="code/general.js"></script>
+    <script src="code/embeds/iviewer_embed.js"></script>
 </head>
 
 <!-- the newly implemented taskbar -->
@@ -20,6 +21,14 @@
             Hi! I'm Scatty! <small>(typically @somescatty online, although <a href="./accounts.html">my obscene amount of old accounts kind of dilute that.</a>)</small>
             <br>
             I'm a 16 year old guy with autism! I like to think that the autism diagnosis is irrelevant for most people, but I also keep accidentally proving that it isn't in my life, so...
+        </p>
+
+        <h2 style="color: blue;">What You Need To Know About Me</h2>
+        <hr style="border-color: blue;">
+        <p>
+            I'm not great at describing myself, so bear with me!
+            <br>
+
         </p>
 
         <h2>Interests Galore Woah</h2>
@@ -63,11 +72,36 @@
                 </ul>
             </li>
         </ol>
+    </div>
 
-        <h2></h2>
+    <div class="window">
+        <h1 style="color: cadetblue;">About My Personas</h1>
+        <hr style="border-color: cadetblue;">
+        <h2>Active Personas!</h2>
         <hr>
-        <p>
-
-        </p>
+        <div class="grid" style="grid-template-columns: 20% 20% 20% 20% 20%;">
+            <div class="window">
+                <a href="./image-viewer.html?image=Current Scatty PFP">
+                    <img src="./images/scatty_october2026.png" class="gridImage">
+                </a>
+                <h3>Scatty</h3>
+                <p>The scaturriel (cat-squirrel hybrid)! <small>(This guy's pretty good at existing!)</small></p>
+            </div>
+        </div>
+        <h2>Inactive / Old Personas!</h2>
+        <hr>
+        <div class="grid" style="grid-template-columns: 20% 20% 20% 20% 20%;">
+            <div class="window">
+                <a href="./image-viewer.html?image=Block 2026">
+                    <img src="./images/block_human.png" class="gridImage"></img>
+                </a>
+                <h3>Block</h3>
+                <p>My last persona before I straight up shifted to being a furball :P <br><br>He was mostly used for my YT.</p>
+            </div>
+        </div>
     </div>
 </body>
+
+<script>
+    updateImageEmbeds();
+</script>

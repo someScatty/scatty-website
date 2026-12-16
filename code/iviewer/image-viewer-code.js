@@ -11,7 +11,7 @@ async function updatePage(list) {
     descript.innerText = list.description;
 
     let fullPath = "./images/" + list.file_path;
-    console.log(fullPath);
+    // console.log(fullPath);
     // const IMAGEDATA = fetch(fullPath)
     //     .then((response) => response.blob())
     //     .then((response) => {
@@ -38,11 +38,17 @@ async function updateImageData() {
                 }
             }
             console.log(imageJSON);
-            if (imageJSON) {
-                updatePage(imageJSON);
-            } else {
-                console.error("No such thing as that image. try smth else.")
+            if (!imageJSON) {
+                console.warn("No such thing as that image. try smth else.");
+                imageJSON = {
+                    "color": "gray",
+                    "name": "The Placeholder Image",
+                    "date": "This is not where you're supposed to be... wuh oh...",
+                    "description": "If you saw this through a page of mine, know that the image will be replaced soon! It's just been absurdly long since last time so I've lost my patience. If you're manually typing things in to find secrets... tough luck man, I'm sorry I don't have any. Regardless, please carry on and click that button for me, alright?",
+                    "file_path": "placeholders/missing_image.png"
+                };
             }
+            updatePage(imageJSON);
         });
 }
 window.onload = updateImageData;
